@@ -56,8 +56,9 @@ body {
 	
 	#loading-logo {
 		display: block;
-		background: url('/assets/img/logo-icon-transparent.png') no-repeat;
+		background: url('/assets/img/reidsoftware-logo-dark.svg') no-repeat;
 		width: 320px;
+		max-width: 80vw;
 		height: 160px;
 		background-size: contain;
 		margin: 25vh auto 0;

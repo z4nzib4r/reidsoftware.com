@@ -57,30 +57,18 @@
 	}
 }
 
-#top-logo {
-	$radius: 25px;
-	display: block;
-	height: $radius*2;
-	width: $radius*2;
-	border-radius: $radius;
-	background-image: url('/assets/img/logo-icon-transparent.png');
-	background-repeat: no-repeat;
-	background-size: 50px;
-	background-position: -1px center;
-	background-color: $theme;
-	// animation-name: bgColors;
-	// animation-duration: 20s;
-	// animation-timing-function: linear;
-	// animation-iteration-count: infinite;
-	// animation-direction: forwards;
-	// transition: 200ms ease all;
+#logo-container {
+	min-height: 50px;
 }
 
-#logo-text {
-	color: #fff;
-	font-size: 24px;
-	font-weight: 800;
+#brand-logo {
+	display: block;
+	height: 14px;
+	width: auto;
 
+	@media screen and (min-width: $media-md) {
+		height: 18px;
+	}
 }
 
 #nav-toggle {
@@ -182,6 +170,14 @@
 
 		.icon {
 			margin-right: 8px;
+		}
+	}
+
+	#top-nav-wrapper.light & .nav-item {
+		color: $darkText;
+
+		&:hover {
+			color: $accent;
 		}
 	}
 
