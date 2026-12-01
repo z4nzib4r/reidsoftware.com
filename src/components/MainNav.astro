@@ -1,8 +1,15 @@
-<div id="top-nav-wrapper">
+---
+interface Props {
+    light?: boolean;
+}
+
+const { light = false } = Astro.props;
+const logoSrc = light ? '/assets/img/reidsoftware-logo.svg' : '/assets/img/reidsoftware-logo-dark.svg';
+---
+<div id="top-nav-wrapper" class:list={[{ light }]}>
     <div id="top-nav">
         <a href="/" id="logo-container" class="d-flex align-items-center">
-            <div id="top-logo" class="mr-3"></div>
-            <div id="logo-text">Reid Software</div>
+            <img id="brand-logo" src={logoSrc} alt="Reid Software" width="741" height="76">
         </a>
         <div id="nav-toggle">
             <div class="nav-icon"></div>
