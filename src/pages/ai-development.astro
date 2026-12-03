@@ -4,8 +4,8 @@ import Testimonial from '../components/Testimonial.astro';
 ---
 
 <Layout
-  title="AI-Native Software Development | Agent-First Engineering | Reid Software"
-  description="We build software with specialized AI agents working under written rules, clear limits and automated checks. Senior engineers own the design and the decisions; agents do the implementation inside it."
+  title="AI Development | AI Features and AI-Native Engineering | Reid Software"
+  description="We build AI features people can trust, from document extraction to agentic assistants, and we build software with an AI-native workflow: specialized agents working under written rules, clear limits and automated checks."
 >
   <div id="services-main-page" class="services-page">
 
@@ -19,9 +19,95 @@ import Testimonial from '../components/Testimonial.astro';
   			<div class="row justify-content-start">
   				<div class="col-12 col-md-11 col-lg-9">
   					<div class="hero-content">
-  						<h1>AI-Native Development</h1>
-  						<p>We build software with a team of AI agents, working under rules that senior engineers write, enforce and check.</p>
+  						<h1>AI Development</h1>
+  						<p>We build AI features people can trust, and we build software with an AI-native workflow.</p>
   					</div>
+  				</div>
+  			</div>
+  		</div>
+  	</div>
+
+  	<div id="ai-features" class="section feature-grid">
+  		<div class="container">
+  			<div class="row justify-content-center">
+  				<div class="col-12 col-md-10">
+  					<span class="section-title">AI features</span>
+  					<h3>AI features we build</h3>
+  					<p class="lead-in">We add large language model features to products where the work is reading, sorting and drafting. Each one follows the same pattern: the model proposes, a person or your permission rules decide, and every run leaves a record of its source and its cost.</p>
+  					<div class="row">
+  						<div class="col-12 col-lg-6">
+  							<h4>Document intelligence.</h4>
+  							<p>Drop in a folder of files, a single PDF or pasted text. A multi-pass extractor reads it and proposes structured records and values for a person to review before anything is saved.</p>
+  						</div>
+  						<div class="col-12 col-lg-6">
+  							<h4>Long-document extraction.</h4>
+  							<p>Pull claims and figures out of long reports, each with a citation to its source. When a document is too large for one pass, extraction switches to an inventory pass followed by one pass per item, and caches the document to keep cost down.</p>
+  						</div>
+  						<div class="col-12 col-lg-6">
+  							<h4>Agentic assistants.</h4>
+  							<p>A chat assistant that works beside your forms and checklists. It fills in records, works across a whole account and drafts new entries, acting only through tools that run in your system.</p>
+  						</div>
+  						<div class="col-12 col-lg-6">
+  							<h4>Structured intake.</h4>
+  							<p>Read uploaded submissions, such as proposals, applications or bids, into structured data your system can compare, score and route.</p>
+  						</div>
+  						<div class="col-12 col-lg-6">
+  							<h4>Summaries and drafts.</h4>
+  							<p>Document summaries and classification, first drafts of profiles and marketing copy, and digests of recent activity for busy teams.</p>
+  						</div>
+  						<div class="col-12 col-lg-6">
+  							<h4>Connectors for AI tools.</h4>
+  							<p>An MCP server that lets staff and AI assistants such as Claude read your data through a set of tools and request changes as proposals a person approves. Every agent token is registered and can be revoked, and every change records how it came in.</p>
+  						</div>
+  					</div>
+  				</div>
+  			</div>
+  		</div>
+  	</div>
+
+  	<div id="ai-principles" class="section feature-grid gray-bg">
+  		<div class="container">
+  			<div class="row justify-content-center">
+  				<div class="col-12 col-md-10">
+  					<h3>How we build them</h3>
+  					<div class="row">
+  						<div class="col-12 col-lg-6">
+  							<h4>The model proposes, a person decides.</h4>
+  							<p>Extracted data lands as a proposal with a review step. A person's edits win over the model's, and changes requested by an agent are applied only after approval.</p>
+  						</div>
+  						<div class="col-12 col-lg-6">
+  							<h4>Every claim has a source.</h4>
+  							<p>Extracted values carry citations to the document they came from, shown right beside the value, so a reviewer can check them in one click.</p>
+  						</div>
+  						<div class="col-12 col-lg-6">
+  							<h4>The model sits outside the trust boundary.</h4>
+  							<p>Permission rules live in your code, not in prompts. Hosted agents run in a locked-down sandbox, and their tools run in your system, which decides what each tool may read.</p>
+  						</div>
+  						<div class="col-12 col-lg-6">
+  							<h4>Background work by default.</h4>
+  							<p>Model calls run in background workers. If a provider is down, the work waits in a queue instead of failing the person's request.</p>
+  						</div>
+  						<div class="col-12 col-lg-6">
+  							<h4>Cost and activity you can see.</h4>
+  							<p>Each job stores its usage, priced per feature on an operations dashboard. Staff can review every chat, extraction and run log, along with what it cost.</p>
+  						</div>
+  						<div class="col-12 col-lg-6">
+  							<h4>Tested like everything else.</h4>
+  							<p>AI code paths sit inside the same adversarial test suite as the rest of the product, so a model feature cannot quietly weaken who is allowed to see what.</p>
+  						</div>
+  					</div>
+  				</div>
+  			</div>
+  		</div>
+  	</div>
+
+  	<div id="ai-workflow-intro" class="section feature-grid">
+  		<div class="container">
+  			<div class="row justify-content-center">
+  				<div class="col-12 col-md-10">
+  					<span class="section-title">AI-native workflow</span>
+  					<h3>How we build software with AI agents</h3>
+  					<p class="lead-in">We treat AI agents as a staffed team with written rules, clear limits on their authority and automated checks on their work. Senior engineers set the design and make the decisions that matter; agents carry out the implementation inside it.</p>
   				</div>
   			</div>
   		</div>
@@ -32,7 +118,7 @@ import Testimonial from '../components/Testimonial.astro';
   			<div class="row">
   				<div class="col-12 col-md-8 order-2 order-md-1 col-lg-6" style="pointer-events: auto;">
   					<h2>Agent-First Delivery</h2>
-  					<p>We treat AI agents as a staffed team, not a chat window. Each agent is scoped to a workstream and does the implementation inside a design we have agreed on. Senior engineers own product direction, architecture and the trade-offs between them. A small team can then build and maintain a large, well-tested system, with specs and decision records to show how it got there.</p>
+  					<p>We treat AI agents as a staffed team, not a chat window. Each agent is scoped to a workstream and does the implementation inside a design we have agreed on. Senior engineers own product direction, architecture and the trade-offs between them. The result is a large, well-tested system built at speed, with specs and decision records that show how it got there.</p>
   				</div>
   				<div class="col-12 col-md-4 order-1 order-md-2 col-lg-6">
   					<img src="/assets/img/ai-group.png" alt="Graphic">
@@ -111,7 +197,7 @@ import Testimonial from '../components/Testimonial.astro';
   		</div>
   	</div>
 
-  	<div id="work-with-us" class="section">
+  	<div id="ai-closing" class="section feature-grid">
   		<div class="container">
   			<div class="row justify-content-center">
   				<div class="col-12 col-md-10">
@@ -119,7 +205,7 @@ import Testimonial from '../components/Testimonial.astro';
   					<div class="row">
   						<div class="col-12 col-lg-6">
   							<h4>AI in your product.</h4>
-  							<p>We design and build features that use large language models, such as assistants, search, document processing and workflow automation, with the same tests and access controls as the rest of your system.</p>
+  							<p>We add the features above to new or existing software, with the same tests and access controls as the rest of your system.</p>
   						</div>
   						<div class="col-12 col-lg-6">
   							<h4>AI in your team's workflow.</h4>
