@@ -125,6 +125,17 @@
 	}
 }
 
+.btn--on-dark {
+	background: #fff;
+	border-color: #fff;
+	color: var(--ink);
+	&:hover {
+		background: var(--sky);
+		border-color: var(--sky);
+		color: var(--ink);
+	}
+}
+
 .btn--small {
 	min-height: 40px;
 	padding: 0.5rem 1.1rem;
