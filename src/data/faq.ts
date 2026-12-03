@@ -4,7 +4,7 @@ export const faq = [
     id: "faq1",
     question: "What type of services do you offer?",
     answer: [
-      "We pride ourselves on offering varied services that are specifically tailored to accommodate your unique business needs, including strategy, product design, full-stack development, and AI development.",
+      "We pride ourselves on offering varied services that are specifically tailored to accommodate your unique business needs, including AI-native products and workflows, strategy, product design, and full-stack development.",
       "We workshop digital strategies that serve as blueprints towards reaching your business goals. Our team assesses your company's standing, studies the industry landscape, and then constructs a robust plan to boost your digital presence and maximize growth potential. Strategy formulation, risk management, value communication, and digital positioning are the cornerstones of this service.",
       "We also provide product design services. This involves creating user-centric designs that not only look great but also work efficiently. Our team focuses on understanding your customer demographic in depth to create a product that resonates with them on a functional and emotional level, ensuring a seamless and enjoyable user experience. From ideation, prototyping, to final design, we strive to ensure your digital product is intuitive, visually engaging, and scalable.",
       "Whether you require development for a website, mobile application, or any custom software, our expert developers are proficient in multiple coding languages and development frameworks. We work hard to ensure that your digital product is developed to the highest standard, incorporating the latest trends and technologies to secure a competitive edge in your market.",
@@ -59,7 +59,7 @@ export const faq = [
     id: "faq5",
     question: "Can you help us redesign our B2B/enterprise software?",
     answer: [
-      "Yes, absolutely. Our digital agency is well-equipped to assist you in redesigning your B2B or enterprise software. Leveraging our comprehensive services such as strategy formulating, product design, development, digital transformation, and AI-native development, we can drive significant enhancements in your software's user experience, performance, and functionality.",
+      "Yes, absolutely. Our digital agency is well-equipped to assist you in redesigning your B2B or enterprise software. Leveraging our comprehensive services such as strategy formulating, product design, development, digital transformation, and AI-native products and workflows, we can drive significant enhancements in your software's user experience, performance, and functionality.",
       "We specialize in crafting intuitive and user-friendly digital products that meet contemporary business needs and deliver vital competitive advantages. With our proficient team and strategic approach, we ensure the delivery of a seamlessly redesigned software product that surpasses your expectations.",
     ],
   },
