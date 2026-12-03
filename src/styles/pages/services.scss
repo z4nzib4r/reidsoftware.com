@@ -438,3 +438,29 @@
 		}
 	}
 }
+// AI-native development page
+@mixin section-image($width, $side, $offset, $top, $lgTop) {
+	img {
+		width: $width;
+		#{$side}: $offset;
+		top: $top;
+		@media screen and (max-width: $media-lg) {
+			width: 380px;
+			top: $lgTop;
+			#{$side}: 20px;
+		}
+		@media screen and (max-width: $media-md) {
+			position: static;
+			width: 80%;
+			margin-left: -0px;
+			margin-bottom: 40px;
+		}
+	}
+}
+
+#agent-first { @include section-image(640px, right, 40px, -260px, -60px); }
+#context-design { @include section-image(620px, right, 140px, -220px, -80px); }
+#authority { @include section-image(380px, right, 160px, -260px, -60px); }
+#containment { @include section-image(520px, right, 160px, -220px, -80px); }
+#verification { @include section-image(520px, right, 120px, -200px, -40px); }
+#agents-checking-agents { @include section-image(360px, right, 220px, -220px, -80px); }

@@ -1,0 +1,145 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Testimonial from '../components/Testimonial.astro';
+---
+
+<Layout
+  title="AI-Native Software Development | Agent-First Engineering | Reid Software"
+  description="We build software with specialized AI agents working under written rules, clear limits and automated checks. Senior engineers own the design and the decisions; agents do the implementation inside it."
+>
+  <div id="services-main-page" class="services-page">
+
+  	<div id="hero-section">
+  		<video id="hero-video" width="100%" height="auto" poster="" muted loop autoplay>
+  			<source src="/assets/video/bg-video-med.mp4" type="video/mp4">
+  			Your browser does not support the video tag.
+  		</video>
+  		<div id="hero-overlay"></div>
+  		<div class="container">
+  			<div class="row justify-content-start">
+  				<div class="col-12 col-md-11 col-lg-9">
+  					<div class="hero-content">
+  						<h1>AI-Native Development</h1>
+  						<p>We build software with a team of AI agents, working under rules that senior engineers write, enforce and check.</p>
+  					</div>
+  				</div>
+  			</div>
+  		</div>
+  	</div>
+
+  	<div id="agent-first" class="section" style="pointer-events: none;">
+  		<div class="container">
+  			<div class="row">
+  				<div class="col-12 col-md-8 order-2 order-md-1 col-lg-6" style="pointer-events: auto;">
+  					<h2>Agent-First Delivery</h2>
+  					<p>We treat AI agents as a staffed team, not a chat window. Each agent is scoped to a workstream and does the implementation inside a design we have agreed on. Senior engineers own product direction, architecture and the trade-offs between them. A small team can then build and maintain a large, well-tested system, with specs and decision records to show how it got there.</p>
+  				</div>
+  				<div class="col-12 col-md-4 order-1 order-md-2 col-lg-6">
+  					<img src="/assets/img/ai-group.png" alt="Graphic">
+  				</div>
+  			</div>
+  		</div>
+  	</div>
+
+  	<div id="context-design" class="section gray-bg">
+  		<div class="container">
+  			<div class="row justify-content-end">
+  				<div class="col-12 col-md-4 col-lg-6">
+  					<img src="/assets/img/pyramid-group.png" alt="Graphic">
+  				</div>
+  				<div class="col-12 col-md-8 col-lg-6">
+  					<h2>Context Design</h2>
+  					<p>Agents do their best work when they read the right material at the right time. We keep a project's standing instructions short and limited to binding rules. Everything else lives in specs, architecture decision records and the changelog, which an agent loads only when a task calls for it. Those records hold the reasons behind each choice and the list of what we chose not to build, so every new session starts from the written record rather than from guesswork.</p>
+  				</div>
+  			</div>
+  		</div>
+  	</div>
+
+  	<div id="authority" class="section">
+  		<div class="container">
+  			<div class="row justify-content-end">
+  				<div class="col-12 col-md-8 order-2 order-md-1 col-lg-6">
+  					<h2>Clear Lines of Authority</h2>
+  					<p>We decide up front what agents may change and what stays under human review. Code ownership rules mark the sensitive paths, such as permissions, audit logs, core business rules, database migrations and infrastructure, as human-owned. A written list names the decisions an agent must bring back to a person: product direction, architecture and technical debt. Agents move fast inside those lines and stop at them.</p>
+  				</div>
+  				<div class="col-12 col-md-4 order-1 order-md-2 col-lg-6">
+  					<img src="/assets/img/cone-octahedron.png" alt="Graphic">
+  				</div>
+  			</div>
+  		</div>
+  	</div>
+
+  	<div id="containment" class="section gray-bg">
+  		<div class="container">
+  			<div class="row justify-content-end">
+  				<div class="col-12 col-md-4 col-lg-6">
+  					<img src="/assets/img/octahedron.png" alt="Graphic">
+  				</div>
+  				<div class="col-12 col-md-8 col-lg-6">
+  					<h2>Secure Agent Environments</h2>
+  					<p>Agents get the access a task needs and nothing more. They hold no cloud credentials. They work in development containers that block outbound network traffic by default, against local databases filled with synthetic data. Your production systems and your customers' data stay out of their reach.</p>
+  				</div>
+  			</div>
+  		</div>
+  	</div>
+
+  	<div id="verification" class="section">
+  		<div class="container">
+  			<div class="row justify-content-end">
+  				<div class="col-12 col-md-8 order-2 order-md-1 col-lg-6">
+  					<h2>Automated Verification</h2>
+  					<p>Every change an agent makes has to pass type checks, unit tests and adversarial tests before it merges. The whole suite runs offline, with test credentials minted locally, so an agent can check its own work without cloud access. The adversarial tests encode the promises a product makes to its users, such as who is allowed to see what, and a change that breaks one does not ship.</p>
+  				</div>
+  				<div class="col-12 col-md-4 order-1 order-md-2 col-lg-6">
+  					<img src="/assets/img/pyramid.png" alt="Graphic">
+  				</div>
+  			</div>
+  		</div>
+  	</div>
+
+  	<div id="agents-checking-agents" class="section gray-bg">
+  		<div class="container">
+  			<div class="row justify-content-end">
+  				<div class="col-12 col-md-4 col-lg-6">
+  					<img src="/assets/img/shape-stack.png" alt="Graphic">
+  				</div>
+  				<div class="col-12 col-md-8 col-lg-6">
+  					<h2>Agents Checking Agents</h2>
+  					<p>We use agents to find the mistakes other agents make. A nightly red-team agent attacks one part of the system at a time with property-based probes and mutation testing, and logs its progress so the next night picks up where the last one stopped. Over weeks, every module gets attacked in turn.</p>
+  				</div>
+  			</div>
+  		</div>
+  	</div>
+
+  	<div id="work-with-us" class="section">
+  		<div class="container">
+  			<div class="row justify-content-center">
+  				<div class="col-12 col-md-10">
+  					<h3>Bringing AI into your business</h3>
+  					<div class="row">
+  						<div class="col-12 col-lg-6">
+  							<h4>AI in your product.</h4>
+  							<p>We design and build features that use large language models, such as assistants, search, document processing and workflow automation, with the same tests and access controls as the rest of your system.</p>
+  						</div>
+  						<div class="col-12 col-lg-6">
+  							<h4>AI in your team's workflow.</h4>
+  							<p>We help engineering teams adopt agent-first development: writing the rules, setting the boundaries, building the checks and deciding which work to hand to agents.</p>
+  						</div>
+  						<div class="col-12 col-lg-6">
+  							<h4>Judgment about limits.</h4>
+  							<p>The hard part of this work is knowing where agents need limits. We delegate implementation and keep credentials, trust rules, permanent records and data schemas under human review.</p>
+  						</div>
+  						<div class="col-12 col-lg-6">
+  							<h4>Plain writing.</h4>
+  							<p>We hold code comments, documentation and agent output to one plain-English standard, because agents and people both work better from clear writing.</p>
+  						</div>
+  					</div>
+  				</div>
+  			</div>
+  		</div>
+  	</div>
+
+  </div><!-- end page -->
+
+  <Testimonial index={4} />
+</Layout>
