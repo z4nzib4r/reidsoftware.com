@@ -1,5 +1,7 @@
 ---
 import SectionHead from './SectionHead.astro';
+import AiFeaturesIcon from './icons/AiFeaturesIcon.astro';
+import AiWorkflowIcon from './icons/AiWorkflowIcon.astro';
 ---
 <section id="ai-highlight" class="section section--dark" aria-labelledby="ai-highlight-title">
     <div class="wrap">
@@ -8,7 +10,7 @@ import SectionHead from './SectionHead.astro';
         </SectionHead>
         <div class="ai-grid">
             <article class="ai-card">
-                <img class="ai-card__art" src="/assets/img/pyramid-group.png" alt="" aria-hidden="true" loading="lazy">
+                <div class="ai-card__icon"><AiFeaturesIcon /></div>
                 <h3 class="ai-card__title">AI features</h3>
                 <ul class="prompt-list" role="list">
                     <li>Document extraction with citations to the source</li>
@@ -20,7 +22,7 @@ import SectionHead from './SectionHead.astro';
                 <a href="/ai-development#ai-features" class="link-arrow link-arrow--on-dark">Explore AI features</a>
             </article>
             <article class="ai-card">
-                <img class="ai-card__art" src="/assets/img/ai-group.png" alt="" aria-hidden="true" loading="lazy">
+                <div class="ai-card__icon"><AiWorkflowIcon /></div>
                 <h3 class="ai-card__title">AI-native workflow</h3>
                 <ul class="prompt-list" role="list">
                     <li>Specialized agents for each workstream</li>
