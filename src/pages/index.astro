@@ -1,7 +1,7 @@
 ---
 import Layout from '../layouts/LayoutV2.astro';
 import SectionHead from '../components/v2/SectionHead.astro';
-import CaseStudies from '../components/v2/CaseStudies.astro';
+import CaseTiles from '../components/v2/CaseTiles.astro';
 import Testimonial from '../components/v2/Testimonial.astro';
 import AiHighlight from '../components/v2/AiHighlight.astro';
 import ServicesList from '../components/v2/ServicesList.astro';
@@ -19,23 +19,12 @@ import Faq from '../components/v2/Faq.astro';
       <div class="hero__sub">
         <p class="lead hero__tagline">We combine elevated design with state-of-the-art technology to build software that people actually use.</p>
         <div class="hero__actions">
-          <a href="#case-studies" class="btn">See our work</a>
-          <a href="#ai-highlight" class="btn btn--outline">AI-native</a>
+          <a href="/ai-development" class="btn">AI-native</a>
+          <a href="#case-studies" class="btn btn--outline">See our work</a>
         </div>
       </div>
     </div>
   </section>
-
-  <section id="case-studies" class="section" aria-labelledby="case-studies-title">
-    <div class="wrap">
-      <SectionHead eyebrow="Case studies" title="Advancing education through innovative solutions" id="case-studies-title">
-        <p class="lead">Explore our portfolio of transformative projects, where our expertise in strategy, design, and technology comes together to enhance learning environments and drive educational success.</p>
-      </SectionHead>
-      <CaseStudies />
-    </div>
-  </section>
-
-  <Testimonial index={6} />
 
   <AiHighlight />
 
@@ -54,6 +43,17 @@ import Faq from '../components/v2/Faq.astro';
   </section>
 
   <ServicesList />
+
+  <section id="case-studies" class="section" aria-labelledby="case-studies-title">
+    <div class="wrap">
+      <SectionHead eyebrow="Case studies" title="Advancing education through innovative solutions" id="case-studies-title">
+        <p class="lead">Explore our portfolio of transformative projects, where our expertise in strategy, design, and technology comes together to enhance learning environments and drive educational success.</p>
+      </SectionHead>
+      <CaseTiles />
+    </div>
+  </section>
+
+  <Testimonial index={6} />
 
   <Faq />
 </Layout>

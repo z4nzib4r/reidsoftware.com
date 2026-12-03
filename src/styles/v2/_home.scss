@@ -140,6 +140,91 @@
 	object-position: center top;
 }
 
+// Case study tiles: a compact row of three
+.case-tiles {
+	display: grid;
+	gap: var(--gutter);
+	@media (min-width: $bp-sm) {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+	@media (min-width: $bp-md) {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+	}
+}
+
+.case-tile__link {
+	display: flex;
+	flex-direction: column;
+	height: 100%;
+	overflow: hidden;
+	border: 1px solid var(--rule);
+	border-radius: var(--radius);
+	background: var(--paper);
+	color: inherit;
+	text-decoration: none;
+	transition: border-color 160ms ease, box-shadow 160ms ease;
+	&:hover {
+		color: inherit;
+		border-color: #cdd3de;
+		box-shadow: 0 12px 32px -18px rgba(8, 10, 31, 0.25);
+		.case-tile__media img {
+			transform: scale(1.03);
+		}
+		.link-arrow {
+			color: var(--blue);
+			&::after {
+				transform: translateX(4px);
+			}
+		}
+	}
+}
+
+.case-tile__media {
+	aspect-ratio: 16 / 10;
+	overflow: hidden;
+	background: var(--tint);
+	border-bottom: 1px solid var(--rule);
+	img {
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+		object-position: left top;
+		transition: transform 300ms ease;
+		@media (prefers-reduced-motion: reduce) {
+			transition: none;
+		}
+	}
+}
+
+.case-tile__body {
+	display: flex;
+	flex: 1;
+	flex-direction: column;
+	align-items: flex-start;
+	padding: clamp(1.25rem, 1rem + 1vw, 1.75rem);
+	.link-arrow {
+		margin-top: auto;
+	}
+}
+
+.case-tile__logo {
+	width: auto;
+	max-width: 160px;
+	height: 30px;
+	object-fit: contain;
+	object-position: left center;
+	margin-bottom: 1rem;
+}
+
+.case-tile__title {
+	margin: 0 0 1.5rem;
+	color: var(--ink);
+	font-size: var(--step-1);
+	font-weight: 500;
+	line-height: 1.3;
+	letter-spacing: -0.01em;
+}
+
 // Testimonial
 .quote-section {
 	background: var(--tint);
