@@ -1,0 +1,18 @@
+---
+// A titled block of running text: the heading on the left, prose on the right.
+interface Props {
+    id?: string;
+    title: string;
+    tint?: boolean;
+    lead?: boolean;
+}
+const { id, title, tint = false, lead = false } = Astro.props;
+---
+<section id={id} class:list={['section', 'section--snug', { 'section--tint': tint }]}>
+    <div class="wrap text-block">
+        <h2 class="text-block__title">{title}</h2>
+        <div class:list={['prose', 'text-block__body', { 'prose--lead': lead }]}>
+            <slot />
+        </div>
+    </div>
+</section>

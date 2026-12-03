@@ -18,26 +18,26 @@ export const testimonials = [
   },
   {
     text: "Working with Reid Software has become a true partnership. Their leadership team takes personal ownership of our project, proactively introducing innovative ideas, and always remains receptive to feedback. Their commitment results in rapid turnarounds and consistent quality in product design and development.",
-    author: "Dr. Julie S. Owens<br>Co-Founder, Center for Intervention Reasearch in Schools<br>Ohio University",
+    author: "Dr. Julie S. Owens<br>Co-Founder, Center for Intervention Research in Schools<br>Ohio University",
   },
   {
     text: "Reid's outstanding contributions to the team and project extend far beyond just software development. His team regularly participates in brainstorming, project architecture, operations planning and helping us better understand our users.",
-    author: "Dr. Steven W. Evans<br>Co-Founder, Center for Intervention Reasearch in Schools<br>Ohio University",
+    author: "Dr. Steven W. Evans<br>Co-Founder, Center for Intervention Research in Schools<br>Ohio University",
   },
   {
     text: "Throughout our five-year collaboration, Jacob Reid has consistently delivered exceptional value. Beyond his technical acumen in software development, he makes impactful contributions to team discussions, helping us brainstorm innovative solutions. His growing familiarity with our project goals and audience has allowed him to enhance the system's design, ensuring it is both engaging and user-friendly for educators addressing student emotional and behavioral challenges.",
-    author: "Dr. Steven W. Evans<br>Co-Founder, Center for Intervention Reasearch in Schools<br>Ohio University",
+    author: "Dr. Steven W. Evans<br>Co-Founder, Center for Intervention Research in Schools<br>Ohio University",
   },
   {
     text: "Working with Jacob Reid has been an invaluable experience for our team. He has been instrumental in helping us solve complex challenges and providing innovative solutions that enhance both our operations and user interactions. His ability to empower our team through clear guidance and his proactive approach to collaboration have been key to our success.",
-    author: "Dr. Steven W. Evans<br>Co-Founder, Center for Intervention Reasearch in Schools<br>Ohio University",
+    author: "Dr. Steven W. Evans<br>Co-Founder, Center for Intervention Research in Schools<br>Ohio University",
   },
   {
     text: "Jacob Reid has consistently delivered high-quality services, marked by his dedication to frequent communication and active engagement. His approach ensures that the ideas and expertise of all stakeholders are seamlessly integrated into our product, strengthening our partnership and driving its continuous evolution.",
-    author: "Dr. Julie S. Owens<br>Co-Founder, Center for Intervention Reasearch in Schools<br>Ohio University",
+    author: "Dr. Julie S. Owens<br>Co-Founder, Center for Intervention Research in Schools<br>Ohio University",
   },
   {
     text: "Collaborating with Jacob Reid has been a remarkably rewarding experience. Jacob consistently brings fresh ideas to the table and remains receptive to our feedback, which has significantly enhanced the quality of our collaboration and product.",
-    author: "Dr. Julie S. Owens<br>Co-Founder, Center for Intervention Reasearch in Schools<br>Ohio University",
+    author: "Dr. Julie S. Owens<br>Co-Founder, Center for Intervention Research in Schools<br>Ohio University",
   },
 ];

@@ -207,13 +207,6 @@
 	}
 }
 
-.ai-card__art {
-	width: auto;
-	height: 96px;
-	margin-bottom: 1.75rem;
-	opacity: 0.9;
-}
-
 .ai-card__title {
 	font-size: var(--step-3);
 	letter-spacing: -0.02em;
@@ -366,4 +359,52 @@
 	p:last-child {
 		margin-bottom: 0;
 	}
+}
+
+// Line icons for the AI cards
+.ai-card__icon {
+	display: grid;
+	place-items: center;
+	width: 88px;
+	height: 88px;
+	margin-bottom: 1.75rem;
+	border: 1px solid var(--rule-dark);
+	border-radius: 16px;
+	background: rgba(105, 186, 227, 0.06);
+}
+
+.ai-icon {
+	width: 60px;
+	height: 60px;
+	stroke-width: 1.75;
+	stroke-linecap: round;
+	stroke-linejoin: round;
+}
+
+.ai-icon__line {
+	stroke: #dfe4ee;
+}
+
+.ai-icon__line--soft {
+	stroke: var(--mist);
+	opacity: 0.6;
+}
+
+.ai-icon__accent {
+	stroke: var(--sky);
+}
+
+.ai-icon__accent-fill {
+	fill: rgba(105, 186, 227, 0.22);
+	stroke: var(--sky);
+}
+
+.ai-icon__dot {
+	fill: var(--mist);
+	opacity: 0.6;
+}
+
+.ai-icon__badge {
+	fill: var(--ink-soft);
+	stroke: var(--sky);
 }

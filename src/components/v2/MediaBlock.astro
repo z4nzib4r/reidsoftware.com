@@ -1,0 +1,28 @@
+---
+// Case study section with text beside an image. `flip` puts the image first
+// on wide screens; `frame` sets how the image sits: a photo with rounded
+// corners, a logo kept small, or an illustration with no frame.
+interface Props {
+    id?: string;
+    title: string;
+    image: string;
+    alt?: string;
+    flip?: boolean;
+    tint?: boolean;
+    frame?: 'art' | 'photo' | 'logo';
+}
+const { id, title, image, alt = '', flip = false, tint = false, frame = 'art' } = Astro.props;
+---
+<section id={id} class:list={['section', 'section--snug', { 'section--tint': tint }]}>
+    <div class:list={['wrap', 'media-block', { 'media-block--flip': flip }]}>
+        <div class="media-block__text">
+            <h2 class="media-block__title">{title}</h2>
+            <div class="prose">
+                <slot />
+            </div>
+        </div>
+        <div class:list={['media-block__media', `media-block__media--${frame}`]}>
+            <img src={image} alt={alt} loading="lazy">
+        </div>
+    </div>
+</section>

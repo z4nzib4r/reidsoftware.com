@@ -1,9 +1,18 @@
+---
+interface Props {
+    /** Hide the "Have a project for us?" band, for pages that already ask. */
+    hideCta?: boolean;
+}
+const { hideCta = false } = Astro.props;
+---
+{!hideCta && (
 <section class="footer-cta" aria-labelledby="footer-cta-title">
     <div class="wrap">
         <h2 id="footer-cta-title" class="footer-cta__title">Have a project for us?</h2>
         <p class="footer-cta__text">Contact us at <a href="mailto:hello@reidsoftware.com">hello@reidsoftware.com</a> to get started!</p>
     </div>
 </section>
+)}
 
 <footer class="site-footer">
     <div class="wrap site-footer__inner">

@@ -1,0 +1,29 @@
+---
+// Header for inner pages: a mono breadcrumb, the page title and an intro.
+interface Crumb {
+    label: string;
+    href?: string;
+}
+interface Props {
+    crumbs: Crumb[];
+    title: string;
+}
+const { crumbs, title } = Astro.props;
+---
+<section class="page-hero">
+    <div class="hero__bg hero__bg--page" aria-hidden="true"></div>
+    <div class="wrap">
+        <nav class="eyebrow page-hero__crumbs" aria-label="Breadcrumb">
+            {crumbs.map((crumb, i) => (
+                <Fragment>
+                    {i > 0 && <span class="page-hero__sep" aria-hidden="true">/</span>}
+                    {crumb.href ? <a href={crumb.href}>{crumb.label}</a> : <span aria-current="page">{crumb.label}</span>}
+                </Fragment>
+            ))}
+        </nav>
+        <h1 class="page-hero__title">{title}</h1>
+        <div class="page-hero__lead">
+            <slot />
+        </div>
+    </div>
+</section>
