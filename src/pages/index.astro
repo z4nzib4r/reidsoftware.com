@@ -12,20 +12,16 @@ import Faq from '../components/v2/Faq.astro';
   title="Innovative Digital Solutions & Transformation | Reid Software"
   description="Unleash your business potential with our strategic planning, product design, top-notch development, AI features and AI-native engineering. Turn your great ideas into digital realities today."
 >
-  <section class="hero">
-    <div class="wrap">
-      <h1 class="hero__title">Building innovative technology for <span class="nowrap">K-12</span> classrooms and <span class="nowrap">AI-powered</span> products</h1>
+  <section class="hero hero--grid">
+    <div class="hero__bg" aria-hidden="true"></div>
+    <div class="wrap hero__inner">
+      <h1 class="hero__title">Thoughtful software, built AI-native</h1>
       <div class="hero__sub">
         <p class="lead hero__tagline">We build custom software for education, and AI features and AI-native workflows for teams that want both speed and control.</p>
         <div class="hero__actions">
           <a href="#case-studies" class="btn">See our work</a>
           <a href="#ai-highlight" class="btn btn--outline">AI development</a>
         </div>
-      </div>
-    </div>
-    <div class="wrap">
-      <div class="hero__media">
-        <video src="/assets/video/bg-video-med.mp4" muted loop autoplay playsinline aria-hidden="true"></video>
       </div>
     </div>
   </section>
@@ -62,12 +58,3 @@ import Faq from '../components/v2/Faq.astro';
   <Faq />
 </Layout>
 
-<script>
-  // Respect reduced-motion preferences for the hero video.
-  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    document.querySelectorAll<HTMLVideoElement>('.hero__media video').forEach((v) => {
-      v.removeAttribute('autoplay');
-      v.pause();
-    });
-  }
-</script>
