@@ -47,56 +47,20 @@
 	}
 }
 
-// Hero background options. Each is a modifier on .hero that styles
-// .hero__bg; only one is used at a time.
+// Hero background: the logo's prompt chevron, oversized and faint.
 .hero__bg {
 	position: absolute;
 	inset: 0;
 	z-index: -1;
 	pointer-events: none;
-}
-
-// Option 1: dot grid, like engineering paper, fading toward the text.
-.hero--dots .hero__bg {
-	background-image: radial-gradient(circle, rgba(75, 88, 117, 0.42) 1.1px, transparent 1.5px);
-	background-size: 22px 22px;
-	background-position: center;
-	mask-image: radial-gradient(ellipse 70% 90% at 85% 30%, #000 10%, transparent 75%);
-	-webkit-mask-image: radial-gradient(ellipse 70% 90% at 85% 30%, #000 10%, transparent 75%);
-}
-
-// Option 2: fine square grid lines over a faint sky glow, fading out from the top right.
-.hero--grid {
-	background: radial-gradient(ellipse 60% 80% at 92% 0%, rgba(105, 186, 227, 0.12), transparent 70%);
-}
-.hero--grid .hero__bg {
-	background-image:
-		linear-gradient(to right, rgba(31, 122, 179, 0.14) 1px, transparent 1px),
-		linear-gradient(to bottom, rgba(31, 122, 179, 0.14) 1px, transparent 1px);
-	background-size: 56px 56px;
-	background-position: -1px -1px;
-	mask-image: radial-gradient(ellipse 70% 100% at 92% 0%, #000 15%, transparent 75%);
-	-webkit-mask-image: radial-gradient(ellipse 70% 100% at 92% 0%, #000 15%, transparent 75%);
-}
-
-// Option 3: soft glow in the logo's sky and blue.
-.hero--glow .hero__bg {
-	background:
-		radial-gradient(ellipse 55% 70% at 88% 12%, rgba(105, 186, 227, 0.22), transparent 70%),
-		radial-gradient(ellipse 45% 60% at 70% 95%, rgba(31, 122, 179, 0.1), transparent 70%),
-		linear-gradient(180deg, #fbfcfe, var(--paper));
-}
-
-// Option 4: the logo's prompt chevron, oversized and faint, at the right edge.
-.hero--chevron .hero__bg {
 	background-color: #fbfcfe;
 	background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='85 -604 430 598'%3E%3Cpath fill='%231f7ab3' fill-opacity='0.07' d='M85 -144 382 -301V-309L85 -466V-604L515 -374V-236L85 -6Z'/%3E%3C/svg%3E");
 	background-repeat: no-repeat;
 	background-size: auto 50%;
 	background-position: right max(var(--page-pad), calc((100vw - var(--max)) / 2)) top 16%;
 	@media (max-width: #{$bp-md - 1px}) {
-		background-size: auto 70%;
-		background-position: right -30vw top 20%;
+		background-size: auto 30%;
+		background-position: right -14vw top 6%;
 	}
 }
 
