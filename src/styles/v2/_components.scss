@@ -1,0 +1,183 @@
+@use 'tokens' as *;
+
+// Layout primitives
+.wrap {
+	width: 100%;
+	max-width: calc(var(--max) + 2 * var(--page-pad));
+	margin-inline: auto;
+	padding-inline: var(--page-pad);
+}
+
+.section {
+	padding-block: var(--section-pad);
+}
+
+.section--tint {
+	background: var(--tint);
+}
+
+.section--dark {
+	background: var(--ink);
+	color: var(--mist);
+	h2, h3 {
+		color: #fff;
+	}
+}
+
+// Text styles
+.lead {
+	font-size: var(--step-1);
+	line-height: 1.55;
+	color: var(--slate);
+	max-width: 40em;
+	.section--dark & {
+		color: var(--mist);
+	}
+}
+
+// Mono label with a prompt marker, echoing the ">" in the logo.
+.eyebrow {
+	margin: 0;
+	font-family: var(--font-mono);
+	font-size: clamp(0.8125rem, 0.77rem + 0.19vw, 0.9375rem);
+	font-weight: 500;
+	line-height: 1.4;
+	letter-spacing: 0.02em;
+	text-transform: lowercase;
+	color: var(--slate);
+	&::before {
+		content: '>';
+		margin-right: 0.6em;
+		color: var(--blue);
+		font-weight: 500;
+	}
+	.section--dark & {
+		color: var(--mist);
+		&::before {
+			color: var(--sky);
+		}
+	}
+}
+
+// Section header: eyebrow in the first columns, heading and intro beside it.
+.section-head {
+	display: grid;
+	gap: 1.25rem var(--gutter);
+	margin-bottom: clamp(2.5rem, 1.8rem + 3vw, 4.5rem);
+	@media (min-width: $bp-md) {
+		grid-template-columns: repeat(12, minmax(0, 1fr));
+		.eyebrow {
+			grid-column: 1 / span 3;
+			padding-top: 0.9em;
+		}
+		.section-head__body {
+			grid-column: 4 / -1;
+		}
+	}
+	.lead {
+		margin-top: 1.25rem;
+		margin-bottom: 0;
+	}
+	.btn {
+		margin-top: 2rem;
+	}
+}
+
+.section-head__title {
+	font-size: var(--step-4);
+	line-height: 1.06;
+	letter-spacing: -0.025em;
+	max-width: 18em;
+}
+
+// Buttons
+.btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 0.5em;
+	min-height: 48px;
+	padding: 0.75rem 1.4rem;
+	border: 1.5px solid var(--ink);
+	border-radius: 999px;
+	background: var(--ink);
+	color: #fff;
+	font-family: var(--font-sans);
+	font-size: var(--step-0);
+	font-weight: 500;
+	line-height: 1.2;
+	text-decoration: none;
+	transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease;
+	&:hover {
+		background: var(--blue);
+		border-color: var(--blue);
+		color: #fff;
+	}
+}
+
+.btn--outline {
+	background: transparent;
+	color: var(--ink);
+	&:hover {
+		background: var(--ink);
+		border-color: var(--ink);
+		color: #fff;
+	}
+}
+
+.btn--small {
+	min-height: 40px;
+	padding: 0.5rem 1.1rem;
+	font-size: var(--step--1);
+}
+
+// Text link with a trailing arrow
+.link-arrow {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.5em;
+	font-weight: 500;
+	color: var(--ink);
+	text-decoration: none;
+	border-bottom: 1.5px solid currentColor;
+	padding-bottom: 2px;
+	&::after {
+		content: '→';
+		transition: transform 160ms ease;
+	}
+	&:hover {
+		color: var(--blue);
+		&::after {
+			transform: translateX(4px);
+		}
+	}
+}
+
+.link-arrow--on-dark {
+	color: #fff;
+	&:hover {
+		color: var(--sky);
+	}
+}
+
+// List with mono prompt markers
+.prompt-list {
+	li {
+		position: relative;
+		padding: 0.7rem 0 0.7rem 1.6rem;
+		border-top: 1px solid var(--rule);
+		&::before {
+			content: '>';
+			position: absolute;
+			left: 0;
+			font-family: var(--font-mono);
+			color: var(--blue);
+		}
+	}
+	.section--dark & li {
+		border-top-color: var(--rule-dark);
+		&::before {
+			color: var(--sky);
+		}
+	}
+}

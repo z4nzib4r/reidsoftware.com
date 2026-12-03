@@ -1,0 +1,23 @@
+---
+import { faq } from '../../data/faq';
+---
+<section id="faq" class="section" aria-labelledby="faq-title">
+    <div class="wrap faq">
+        <div class="faq__head">
+            <h2 id="faq-title" class="section-head__title">FAQ</h2>
+        </div>
+        <div class="faq__list">
+            {faq.map((item) => (
+                <details class="faq__item" id={item.id}>
+                    <summary class="faq__question">
+                        <span>{item.question}</span>
+                        <span class="faq__icon" aria-hidden="true"></span>
+                    </summary>
+                    <div class="faq__answer">
+                        {item.answer.map((paragraph) => <p set:html={paragraph} />)}
+                    </div>
+                </details>
+            ))}
+        </div>
+    </div>
+</section>
