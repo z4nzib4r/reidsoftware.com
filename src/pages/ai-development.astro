@@ -1,231 +1,142 @@
 ---
-import Layout from '../layouts/Layout.astro';
-import Testimonial from '../components/Testimonial.astro';
+import Layout from '../layouts/LayoutV2.astro';
+import PageHero from '../components/v2/PageHero.astro';
+import SectionHead from '../components/v2/SectionHead.astro';
+import FeatureRow from '../components/v2/FeatureRow.astro';
+import Testimonial from '../components/v2/Testimonial.astro';
 ---
 
 <Layout
   title="AI Development | AI Features and AI-Native Engineering | Reid Software"
   description="We build AI features people can trust, and we use AI agents to deliver software faster, with experienced people in charge of the decisions that matter."
 >
-  <div id="services-main-page" class="services-page">
+  <PageHero crumbs={[{ label: 'services', href: '/services' }, { label: 'ai development' }]} title="AI Development">
+    <p>We build AI features people can trust, and we build software with an AI-native workflow.</p>
+  </PageHero>
 
-  	<div id="hero-section">
-  		<video id="hero-video" width="100%" height="auto" poster="" muted loop autoplay>
-  			<source src="/assets/video/bg-video-med.mp4" type="video/mp4">
-  			Your browser does not support the video tag.
-  		</video>
-  		<div id="hero-overlay"></div>
-  		<div class="container">
-  			<div class="row justify-content-start">
-  				<div class="col-12 col-md-11 col-lg-9">
-  					<div class="hero-content">
-  						<h1>AI Development</h1>
-  						<p>We build AI features people can trust, and we build software with an AI-native workflow.</p>
-  					</div>
-  				</div>
-  			</div>
-  		</div>
-  	</div>
+  <section id="ai-features" class="section" aria-labelledby="ai-features-title">
+    <div class="wrap">
+      <SectionHead eyebrow="AI features" title="AI features we build" id="ai-features-title">
+        <p class="lead">We add AI to products where people spend their time reading, sorting and drafting. The AI does the first pass, and your team makes the call.</p>
+      </SectionHead>
+      <div class="offset-grid">
+        <div class="point-grid">
+          <div class="point">
+            <h3 class="point__title">Document intelligence.</h3>
+            <p>Turn documents into data your team can review and use, instead of retyping it by hand.</p>
+          </div>
+          <div class="point">
+            <h3 class="point__title">Research and analysis.</h3>
+            <p>Find the key facts in long reports, with a link back to where each one came from.</p>
+          </div>
+          <div class="point">
+            <h3 class="point__title">AI assistants.</h3>
+            <p>Assistants that work inside your product and help people fill in records and draft new work.</p>
+          </div>
+          <div class="point">
+            <h3 class="point__title">Structured intake.</h3>
+            <p>Read applications, proposals and other submissions so your team can compare and route them faster.</p>
+          </div>
+          <div class="point">
+            <h3 class="point__title">Summaries and drafts.</h3>
+            <p>Summaries, first drafts and activity digests that give your team time back.</p>
+          </div>
+          <div class="point">
+            <h3 class="point__title">Connectors for AI tools.</h3>
+            <p>Let your staff use the AI tools they already know with your data, under your permissions.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-  	<div id="ai-features" class="section feature-grid">
-  		<div class="container">
-  			<div class="row justify-content-center">
-  				<div class="col-12 col-md-10">
-  					<span class="section-title">AI features</span>
-  					<h3>AI features we build</h3>
-  					<p class="lead-in">We add AI to products where people spend their time reading, sorting and drafting. The AI does the first pass, and your team makes the call.</p>
-  					<div class="row">
-  						<div class="col-12 col-lg-6">
-  							<h4>Document intelligence.</h4>
-  							<p>Turn documents into data your team can review and use, instead of retyping it by hand.</p>
-  						</div>
-  						<div class="col-12 col-lg-6">
-  							<h4>Research and analysis.</h4>
-  							<p>Find the key facts in long reports, with a link back to where each one came from.</p>
-  						</div>
-  						<div class="col-12 col-lg-6">
-  							<h4>AI assistants.</h4>
-  							<p>Assistants that work inside your product and help people fill in records and draft new work.</p>
-  						</div>
-  						<div class="col-12 col-lg-6">
-  							<h4>Structured intake.</h4>
-  							<p>Read applications, proposals and other submissions so your team can compare and route them faster.</p>
-  						</div>
-  						<div class="col-12 col-lg-6">
-  							<h4>Summaries and drafts.</h4>
-  							<p>Summaries, first drafts and activity digests that give your team time back.</p>
-  						</div>
-  						<div class="col-12 col-lg-6">
-  							<h4>Connectors for AI tools.</h4>
-  							<p>Let your staff use the AI tools they already know with your data, under your permissions.</p>
-  						</div>
-  					</div>
-  				</div>
-  			</div>
-  		</div>
-  	</div>
+  <section id="ai-principles" class="section section--tint" aria-labelledby="ai-principles-title">
+    <div class="wrap">
+      <SectionHead eyebrow="AI features" title="How we build them" id="ai-principles-title" />
+      <div class="offset-grid">
+        <div class="point-grid">
+          <div class="point">
+            <h3 class="point__title">People stay in charge.</h3>
+            <p>The AI makes suggestions. A person approves them before anything important changes.</p>
+          </div>
+          <div class="point">
+            <h3 class="point__title">Every answer has a source.</h3>
+            <p>Results link back to the documents they came from, so people can check them quickly.</p>
+          </div>
+          <div class="point">
+            <h3 class="point__title">Your rules, not the AI's.</h3>
+            <p>Your system decides who can see and change what. The AI works within those rules.</p>
+          </div>
+          <div class="point">
+            <h3 class="point__title">Built to keep working.</h3>
+            <p>If an AI provider has a problem, your product keeps running.</p>
+          </div>
+          <div class="point">
+            <h3 class="point__title">Cost and activity you can see.</h3>
+            <p>You can see what the AI is doing and what it costs.</p>
+          </div>
+          <div class="point">
+            <h3 class="point__title">Tested like everything else.</h3>
+            <p>AI features go through the same testing as the rest of your product.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-  	<div id="ai-principles" class="section feature-grid gray-bg">
-  		<div class="container">
-  			<div class="row justify-content-center">
-  				<div class="col-12 col-md-10">
-  					<h3>How we build them</h3>
-  					<div class="row">
-  						<div class="col-12 col-lg-6">
-  							<h4>People stay in charge.</h4>
-  							<p>The AI makes suggestions. A person approves them before anything important changes.</p>
-  						</div>
-  						<div class="col-12 col-lg-6">
-  							<h4>Every answer has a source.</h4>
-  							<p>Results link back to the documents they came from, so people can check them quickly.</p>
-  						</div>
-  						<div class="col-12 col-lg-6">
-  							<h4>Your rules, not the AI's.</h4>
-  							<p>Your system decides who can see and change what. The AI works within those rules.</p>
-  						</div>
-  						<div class="col-12 col-lg-6">
-  							<h4>Built to keep working.</h4>
-  							<p>If an AI provider has a problem, your product keeps running.</p>
-  						</div>
-  						<div class="col-12 col-lg-6">
-  							<h4>Cost and activity you can see.</h4>
-  							<p>You can see what the AI is doing and what it costs.</p>
-  						</div>
-  						<div class="col-12 col-lg-6">
-  							<h4>Tested like everything else.</h4>
-  							<p>AI features go through the same testing as the rest of your product.</p>
-  						</div>
-  					</div>
-  				</div>
-  			</div>
-  		</div>
-  	</div>
+  <section id="ai-workflow-intro" class="section" aria-labelledby="ai-workflow-title">
+    <div class="wrap">
+      <SectionHead eyebrow="AI-native workflow" title="How we build software with AI agents" id="ai-workflow-title">
+        <p class="lead">AI agents are part of our team. Our senior engineers set the direction and make the decisions that matter, and agents do much of the building. That lets us deliver more in less time.</p>
+      </SectionHead>
+    </div>
+    <div class="wrap feature-rows">
+      <FeatureRow id="agent-first" index="01" title="Agent-First Delivery" image="/assets/img/ai-group.png">
+        <p>We treat AI agents as members of the team, each with a defined job. Our senior engineers own the product direction and the design, and agents build within it. You get well-tested software, delivered faster.</p>
+      </FeatureRow>
+      <FeatureRow id="context-design" index="02" title="Clear Direction" image="/assets/img/pyramid-group.png">
+        <p>Agents do their best work with good direction. We keep a written record of what we are building and why, so every piece of work starts from the same understanding.</p>
+      </FeatureRow>
+      <FeatureRow id="authority" index="03" title="Clear Lines of Authority" image="/assets/img/cone-octahedron.png">
+        <p>We decide up front what agents can do on their own and what needs a person's sign-off. The sensitive decisions stay with our senior engineers.</p>
+      </FeatureRow>
+      <FeatureRow id="containment" index="04" title="Secure Agent Environments" image="/assets/img/octahedron.png">
+        <p>Agents get only the access they need. They work apart from your live systems, and your customers' data stays out of their reach.</p>
+      </FeatureRow>
+      <FeatureRow id="verification" index="05" title="Automated Verification" image="/assets/img/pyramid.png">
+        <p>Every change is checked automatically before it ships. If a change breaks a promise your product makes to its users, it does not ship.</p>
+      </FeatureRow>
+      <FeatureRow id="agents-checking-agents" index="06" title="Agents Checking Agents" image="/assets/img/shape-stack.png">
+        <p>We use AI agents to review other agents' work and find problems before your users do.</p>
+      </FeatureRow>
+    </div>
+  </section>
 
-  	<div id="ai-workflow-intro" class="section feature-grid">
-  		<div class="container">
-  			<div class="row justify-content-center">
-  				<div class="col-12 col-md-10">
-  					<span class="section-title">AI-native workflow</span>
-  					<h3>How we build software with AI agents</h3>
-  					<p class="lead-in">AI agents are part of our team. Our senior engineers set the direction and make the decisions that matter, and agents do much of the building. That lets us deliver more in less time.</p>
-  				</div>
-  			</div>
-  		</div>
-  	</div>
-
-  	<div id="agent-first" class="section" style="pointer-events: none;">
-  		<div class="container">
-  			<div class="row">
-  				<div class="col-12 col-md-8 order-2 order-md-1 col-lg-6" style="pointer-events: auto;">
-  					<h2>Agent-First Delivery</h2>
-  					<p>We treat AI agents as members of the team, each with a defined job. Our senior engineers own the product direction and the design, and agents build within it. You get well-tested software, delivered faster.</p>
-  				</div>
-  				<div class="col-12 col-md-4 order-1 order-md-2 col-lg-6">
-  					<img src="/assets/img/ai-group.png" alt="Graphic">
-  				</div>
-  			</div>
-  		</div>
-  	</div>
-
-  	<div id="context-design" class="section gray-bg">
-  		<div class="container">
-  			<div class="row justify-content-end">
-  				<div class="col-12 col-md-4 col-lg-6">
-  					<img src="/assets/img/pyramid-group.png" alt="Graphic">
-  				</div>
-  				<div class="col-12 col-md-8 col-lg-6">
-  					<h2>Clear Direction</h2>
-  					<p>Agents do their best work with good direction. We keep a written record of what we are building and why, so every piece of work starts from the same understanding.</p>
-  				</div>
-  			</div>
-  		</div>
-  	</div>
-
-  	<div id="authority" class="section">
-  		<div class="container">
-  			<div class="row justify-content-end">
-  				<div class="col-12 col-md-8 order-2 order-md-1 col-lg-6">
-  					<h2>Clear Lines of Authority</h2>
-  					<p>We decide up front what agents can do on their own and what needs a person's sign-off. The sensitive decisions stay with our senior engineers.</p>
-  				</div>
-  				<div class="col-12 col-md-4 order-1 order-md-2 col-lg-6">
-  					<img src="/assets/img/cone-octahedron.png" alt="Graphic">
-  				</div>
-  			</div>
-  		</div>
-  	</div>
-
-  	<div id="containment" class="section gray-bg">
-  		<div class="container">
-  			<div class="row justify-content-end">
-  				<div class="col-12 col-md-4 col-lg-6">
-  					<img src="/assets/img/octahedron.png" alt="Graphic">
-  				</div>
-  				<div class="col-12 col-md-8 col-lg-6">
-  					<h2>Secure Agent Environments</h2>
-  					<p>Agents get only the access they need. They work apart from your live systems, and your customers' data stays out of their reach.</p>
-  				</div>
-  			</div>
-  		</div>
-  	</div>
-
-  	<div id="verification" class="section">
-  		<div class="container">
-  			<div class="row justify-content-end">
-  				<div class="col-12 col-md-8 order-2 order-md-1 col-lg-6">
-  					<h2>Automated Verification</h2>
-  					<p>Every change is checked automatically before it ships. If a change breaks a promise your product makes to its users, it does not ship.</p>
-  				</div>
-  				<div class="col-12 col-md-4 order-1 order-md-2 col-lg-6">
-  					<img src="/assets/img/pyramid.png" alt="Graphic">
-  				</div>
-  			</div>
-  		</div>
-  	</div>
-
-  	<div id="agents-checking-agents" class="section gray-bg">
-  		<div class="container">
-  			<div class="row justify-content-end">
-  				<div class="col-12 col-md-4 col-lg-6">
-  					<img src="/assets/img/shape-stack.png" alt="Graphic">
-  				</div>
-  				<div class="col-12 col-md-8 col-lg-6">
-  					<h2>Agents Checking Agents</h2>
-  					<p>We use AI agents to review other agents' work and find problems before your users do.</p>
-  				</div>
-  			</div>
-  		</div>
-  	</div>
-
-  	<div id="ai-closing" class="section feature-grid">
-  		<div class="container">
-  			<div class="row justify-content-center">
-  				<div class="col-12 col-md-10">
-  					<h3>Bringing AI into your business</h3>
-  					<div class="row">
-  						<div class="col-12 col-lg-6">
-  							<h4>AI in your product.</h4>
-  							<p>We add AI features to new or existing software, held to the same standards as the rest of your system.</p>
-  						</div>
-  						<div class="col-12 col-lg-6">
-  							<h4>AI in your team's workflow.</h4>
-  							<p>We help your team put AI agents to work: where to use them, what rules to set and how to check their work.</p>
-  						</div>
-  						<div class="col-12 col-lg-6">
-  							<h4>Judgment about limits.</h4>
-  							<p>The hard part is knowing where AI needs limits. We help you decide what to hand off and what to keep under human control.</p>
-  						</div>
-  						<div class="col-12 col-lg-6">
-  							<h4>Plain answers.</h4>
-  							<p>We explain what AI can and cannot do for your business in plain terms.</p>
-  						</div>
-  					</div>
-  				</div>
-  			</div>
-  		</div>
-  	</div>
-
-  </div><!-- end page -->
+  <section id="ai-closing" class="section section--dark" aria-labelledby="ai-closing-title">
+    <div class="wrap">
+      <SectionHead eyebrow="AI development" title="Bringing AI into your business" id="ai-closing-title" />
+      <div class="offset-grid">
+        <div class="point-grid">
+          <div class="point">
+            <h3 class="point__title">AI in your product.</h3>
+            <p>We add AI features to new or existing software, held to the same standards as the rest of your system.</p>
+          </div>
+          <div class="point">
+            <h3 class="point__title">AI in your team's workflow.</h3>
+            <p>We help your team put AI agents to work: where to use them, what rules to set and how to check their work.</p>
+          </div>
+          <div class="point">
+            <h3 class="point__title">Judgment about limits.</h3>
+            <p>The hard part is knowing where AI needs limits. We help you decide what to hand off and what to keep under human control.</p>
+          </div>
+          <div class="point">
+            <h3 class="point__title">Plain answers.</h3>
+            <p>We explain what AI can and cannot do for your business in plain terms.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <Testimonial index={4} />
 </Layout>

@@ -1,0 +1,25 @@
+---
+// One numbered row in a list of services or practices: index, title and
+// text, with an optional decorative shape on the right.
+interface Props {
+    id?: string;
+    index: string;
+    title: string;
+    image?: string;
+}
+const { id, index, title, image } = Astro.props;
+---
+<article class="feature-row" id={id}>
+    <p class="feature-row__index" aria-hidden="true">{index}</p>
+    <div class="feature-row__text">
+        <h2 class="feature-row__title">{title}</h2>
+        <div class="prose">
+            <slot />
+        </div>
+    </div>
+    {image && (
+        <div class="feature-row__art" aria-hidden="true">
+            <img src={image} alt="" loading="lazy">
+        </div>
+    )}
+</article>

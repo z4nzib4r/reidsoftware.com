@@ -1,11 +1,16 @@
 ---
 import { testimonials } from '../../data/testimonials';
 
+// Pass an index into the shared testimonials, or text and author directly.
 interface Props {
-    index: number;
+    index?: number;
+    text?: string;
+    author?: string;
 }
 
-const { text, author } = testimonials[Astro.props.index];
+const shared = Astro.props.index !== undefined ? testimonials[Astro.props.index] : undefined;
+const text = Astro.props.text ?? shared?.text;
+const author = Astro.props.author ?? shared?.author;
 ---
 <section class="section quote-section">
     <div class="wrap">

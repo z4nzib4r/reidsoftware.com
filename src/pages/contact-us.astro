@@ -1,21 +1,20 @@
 ---
-import Layout from '../layouts/Layout.astro';
+import Layout from '../layouts/LayoutV2.astro';
 ---
 
 <Layout
   title="Get in Touch with our Digital Experts | Contact Reid Software"
   description="Ready to take your business digital? Contact our team of expert strategists, designers, and developers to discuss how we can facilitate your business's digital metamorphosis."
-  lightHeader
+  hideCta
 >
-  <div class="home-section">
-    <div class="container">
-      <div class="row justify-content-start">
-        <div class="col-12 col-md-8 col-lg-6">
-          <h2 class="section-title">Contact us</h2>
-          <h3>Have a project for us?</h3>
-          <p>Email us at <a href="mailto:hello@reidsoftware.com">hello@reidsoftware.com</a> and we'll be in touch.</p>
-        </div>
+  <section class="page-hero page-hero--solo">
+    <div class="hero__bg hero__bg--page" aria-hidden="true"></div>
+    <div class="wrap">
+      <p class="eyebrow">Contact us</p>
+      <h1 class="page-hero__title">Have a project for us?</h1>
+      <div class="page-hero__lead">
+        <p>Email us at <a href="mailto:hello@reidsoftware.com">hello@reidsoftware.com</a> and we'll be in touch.</p>
       </div>
     </div>
-  </div>
+  </section>
 </Layout>

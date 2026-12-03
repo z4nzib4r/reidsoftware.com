@@ -1,0 +1,49 @@
+---
+// Case study opening: a cover image with the client logo, then the title,
+// summary, services and deliverables beside a lead graphic.
+interface Props {
+    cover: string;
+    logo: string;
+    logoWidth?: number;
+    name: string;
+    title: string;
+    subhead: string;
+    services: string[];
+    deliverables: string[];
+    image?: string;
+}
+const { cover, logo, logoWidth = 240, name, title, subhead, services, deliverables, image } = Astro.props;
+---
+<div class="wrap case-cover-wrap">
+    <div class="case-cover" style={`background-image: url('${cover}')`}>
+        <img class="case-cover__logo" src={logo} alt={name} style={`width: ${logoWidth}px`}>
+    </div>
+</div>
+<section class="section section--snug case-intro">
+    <div class:list={['wrap', 'case-intro__grid', { 'case-intro__grid--no-image': !image }]}>
+        <div class="case-intro__text">
+            <nav class="eyebrow page-hero__crumbs" aria-label="Breadcrumb">
+                <a href="/work">work</a>
+                <span class="page-hero__sep" aria-hidden="true">/</span>
+                <span aria-current="page">case study</span>
+            </nav>
+            <h1 class="case-intro__title">{title}</h1>
+            <p class="lead case-intro__subhead">{subhead}</p>
+            <div class="case-meta">
+                <div>
+                    <h2 class="case-meta__label">Services</h2>
+                    <ul role="list">{services.map((s) => <li>{s}</li>)}</ul>
+                </div>
+                <div>
+                    <h2 class="case-meta__label">Deliverables</h2>
+                    <ul role="list">{deliverables.map((d) => <li>{d}</li>)}</ul>
+                </div>
+            </div>
+        </div>
+        {image && (
+            <div class="case-intro__media">
+                <img src={image} alt="" loading="lazy">
+            </div>
+        )}
+    </div>
+</section>

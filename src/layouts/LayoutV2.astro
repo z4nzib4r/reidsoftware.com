@@ -1,6 +1,5 @@
 ---
-// Layout for redesigned pages. Pages move here one at a time; everything
-// else stays on Layout.astro until it is redesigned.
+// Site layout: self-hosted IBM Plex, the shared nav and footer.
 import '@fontsource-variable/ibm-plex-sans/wght.css';
 import '@fontsource-variable/ibm-plex-sans/wght-italic.css';
 import '@fontsource/ibm-plex-mono/400.css';
@@ -13,9 +12,11 @@ interface Props {
     title: string;
     description: string;
     image?: string;
+    /** Hide the footer's contact band. */
+    hideCta?: boolean;
 }
 
-const { title, description, image } = Astro.props;
+const { title, description, image, hideCta = false } = Astro.props;
 const url = new URL(Astro.url.pathname, Astro.site);
 ---
 
@@ -45,7 +46,7 @@ const url = new URL(Astro.url.pathname, Astro.site);
     <main id="main">
         <slot />
     </main>
-    <Footer />
+    <Footer hideCta={hideCta} />
 
     <!-- Global site tag (gtag.js) - Google Analytics -->
     <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-9RMH0S0T0R"></script>

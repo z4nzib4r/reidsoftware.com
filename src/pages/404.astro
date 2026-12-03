@@ -1,17 +1,16 @@
 ---
-import Layout from '../layouts/Layout.astro';
+import Layout from '../layouts/LayoutV2.astro';
 ---
 
-<Layout title="Page Not Found | Reid Software" description="Sorry, the page you were trying to view does not exist." lightHeader>
-  <div class="home-section">
-    <div class="container">
-      <div class="row justify-content-start">
-        <div class="col-12 col-md-8 col-lg-6">
-          <h2 class="section-title">Page not found</h2>
-          <h3>Sorry, the page you were trying to view does not exist.</h3>
-          <a href="/" class="btn btn-primary">Back to home</a>
-        </div>
+<Layout title="Page Not Found | Reid Software" description="Sorry, the page you were trying to view does not exist." hideCta>
+  <section class="page-hero page-hero--solo">
+    <div class="hero__bg hero__bg--page" aria-hidden="true"></div>
+    <div class="wrap">
+      <p class="eyebrow">Page not found</p>
+      <h1 class="page-hero__title">Sorry, the page you were trying to view does not exist.</h1>
+      <div class="page-hero__lead">
+        <a href="/" class="btn">Back to home</a>
       </div>
     </div>
-  </div>
+  </section>
 </Layout>

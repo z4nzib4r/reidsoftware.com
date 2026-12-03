@@ -1,7 +1,7 @@
-// Styles for redesigned pages (LayoutV2). Kept separate from the legacy
-// stylesheet so redesigned and legacy pages never share rules.
+// Site styles.
 @use 'tokens';
 @use 'base';
 @use 'components';
 @use 'header-footer';
 @use 'home';
+@use 'pages';
