@@ -1,38 +1,17 @@
 ---
 import SectionHead from './SectionHead.astro';
-import AiFeaturesIcon from './icons/AiFeaturesIcon.astro';
-import AiWorkflowIcon from './icons/AiWorkflowIcon.astro';
 ---
 <section id="ai-highlight" class="section section--dark" aria-labelledby="ai-highlight-title">
     <div class="wrap">
         <SectionHead eyebrow="AI-native" title="AI features people can trust, built with an AI-native workflow" id="ai-highlight-title">
             <p class="lead">We build AI into products to take on the reading, sorting and drafting, and we use AI agents to deliver software faster. In both, people stay in charge of the decisions that matter.</p>
+            <ul class="prompt-list ai-teaser__list" role="list">
+                <li>Documents turned into usable data</li>
+                <li>Assistants that work inside your product</li>
+                <li>Faster delivery of well-tested software</li>
+                <li>Your systems and data kept secure</li>
+            </ul>
+            <a href="/ai-development" class="btn btn--on-dark">Explore AI-native</a>
         </SectionHead>
-        <div class="ai-grid">
-            <article class="ai-card">
-                <div class="ai-card__icon"><AiFeaturesIcon /></div>
-                <h3 class="ai-card__title">AI features</h3>
-                <ul class="prompt-list" role="list">
-                    <li>Documents turned into usable data</li>
-                    <li>Assistants that work inside your product</li>
-                    <li>Faster review of applications and proposals</li>
-                    <li>Summaries and first drafts</li>
-                    <li>Your data in the AI tools your staff use</li>
-                </ul>
-                <a href="/ai-development#ai-features" class="link-arrow link-arrow--on-dark">Explore AI features</a>
-            </article>
-            <article class="ai-card">
-                <div class="ai-card__icon"><AiWorkflowIcon /></div>
-                <h3 class="ai-card__title">AI-native workflow</h3>
-                <ul class="prompt-list" role="list">
-                    <li>AI agents as part of the team</li>
-                    <li>Senior engineers set the direction</li>
-                    <li>Your systems and data kept secure</li>
-                    <li>Every change checked before it ships</li>
-                    <li>Faster delivery of well-tested software</li>
-                </ul>
-                <a href="/ai-development#ai-workflow-intro" class="link-arrow link-arrow--on-dark">Explore our workflow</a>
-            </article>
-        </div>
     </div>
 </section>
