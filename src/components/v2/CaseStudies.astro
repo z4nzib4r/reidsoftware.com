@@ -1,0 +1,17 @@
+---
+import { caseStudies } from '../../data/caseStudies';
+---
+<ul class="case-list" role="list">
+    {caseStudies.map((study) => (
+        <li class="case-card" id={study.id}>
+            <div class="case-card__text">
+                <img class="case-card__logo" src={study.logo} alt={study.name} width={study.logoWidth} loading="lazy">
+                <p class="case-card__title">{study.title}</p>
+                <a href={study.href} class="link-arrow">Read case study<span class="visually-hidden">: {study.name}</span></a>
+            </div>
+            <div class="case-card__media">
+                <img src={study.image} alt="" loading="lazy">
+            </div>
+        </li>
+    ))}
+</ul>

@@ -1,0 +1,16 @@
+---
+// Section header: a mono eyebrow on the left, heading and intro on the right.
+interface Props {
+    eyebrow: string;
+    title?: string;
+    id?: string;
+}
+const { eyebrow, title, id } = Astro.props;
+---
+<header class="section-head">
+    <p class="eyebrow">{eyebrow}</p>
+    <div class="section-head__body">
+        {title && <h2 id={id} class="section-head__title">{title}</h2>}
+        <slot />
+    </div>
+</header>

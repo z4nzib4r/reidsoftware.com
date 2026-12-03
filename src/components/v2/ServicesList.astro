@@ -1,0 +1,18 @@
+---
+import { services } from '../../data/services';
+---
+<section class="section section--tint" aria-labelledby="services-title">
+    <div class="wrap">
+        <h2 id="services-title" class="eyebrow services__eyebrow">Services</h2>
+        <div class="services-grid">
+            {services.map((service) => (
+                <div class="service">
+                    <h3 class="service__title">{service.title}</h3>
+                    <ul class="service__list" role="list">
+                        {service.items.map((item) => <li>{item}</li>)}
+                    </ul>
+                </div>
+            ))}
+        </div>
+    </div>
+</section>

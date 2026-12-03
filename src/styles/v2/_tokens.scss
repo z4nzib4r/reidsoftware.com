@@ -1,0 +1,38 @@
+// Design tokens. Colors come from the logo: navy ink, blue, slate and sky.
+$bp-sm: 600px;
+$bp-md: 900px;
+$bp-lg: 1200px;
+
+:root {
+	--ink: #080a1f;
+	--ink-soft: #1d2236;
+	--text: #2a3047;
+	--slate: #4b5875;
+	--muted: #6b7590;
+	--blue: #1f7ab3;
+	--blue-dark: #17608e;
+	--sky: #69bae3;
+	--mist: #a3b0c8;
+	--paper: #ffffff;
+	--tint: #f4f6f9;
+	--rule: #e1e5ec;
+	--rule-dark: rgba(163, 176, 200, 0.22);
+
+	--font-sans: 'IBM Plex Sans Variable', 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+	--font-mono: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+
+	// Fluid type scale, 360px to 1440px viewports.
+	--step--1: clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem);
+	--step-0: clamp(1rem, 0.96rem + 0.19vw, 1.125rem);
+	--step-1: clamp(1.125rem, 1.04rem + 0.37vw, 1.375rem);
+	--step-2: clamp(1.375rem, 1.21rem + 0.74vw, 1.875rem);
+	--step-3: clamp(1.75rem, 1.43rem + 1.39vw, 2.75rem);
+	--step-4: clamp(2.125rem, 1.6rem + 2.31vw, 3.75rem);
+	--step-5: clamp(2.5rem, 1.67rem + 3.7vw, 5rem);
+
+	--gutter: clamp(1rem, 0.5rem + 2.2vw, 2rem);
+	--page-pad: clamp(1rem, 0.2rem + 3.6vw, 3.5rem);
+	--section-pad: clamp(4.5rem, 3rem + 6.7vw, 9rem);
+	--max: 1280px;
+	--radius: 10px;
+}

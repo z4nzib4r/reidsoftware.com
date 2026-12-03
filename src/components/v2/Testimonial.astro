@@ -1,0 +1,19 @@
+---
+import { testimonials } from '../../data/testimonials';
+
+interface Props {
+    index: number;
+}
+
+const { text, author } = testimonials[Astro.props.index];
+---
+<section class="section quote-section">
+    <div class="wrap">
+        <figure class="quote">
+            <blockquote>
+                <p>{text}</p>
+            </blockquote>
+            <figcaption set:html={author} />
+        </figure>
+    </div>
+</section>

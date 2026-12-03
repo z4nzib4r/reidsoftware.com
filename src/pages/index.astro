@@ -1,76 +1,73 @@
 ---
-import Layout from '../layouts/Layout.astro';
-import CaseStudies from '../components/CaseStudies.astro';
-import Faq from '../components/Faq.astro';
-import ServicesList from '../components/ServicesList.astro';
-import Testimonial from '../components/Testimonial.astro';
-import AiHighlight from '../components/AiHighlight.astro';
+import Layout from '../layouts/LayoutV2.astro';
+import SectionHead from '../components/v2/SectionHead.astro';
+import CaseStudies from '../components/v2/CaseStudies.astro';
+import Testimonial from '../components/v2/Testimonial.astro';
+import AiHighlight from '../components/v2/AiHighlight.astro';
+import ServicesList from '../components/v2/ServicesList.astro';
+import Faq from '../components/v2/Faq.astro';
 ---
 
 <Layout
   title="Innovative Digital Solutions & Transformation | Reid Software"
   description="Unleash your business potential with our strategic planning, product design, top-notch development, AI features and AI-native engineering. Turn your great ideas into digital realities today."
 >
-  <div id="hero-section">
-      <video id="hero-video" width="100%" height="auto" poster="" muted loop autoplay>
-          <source src="/assets/video/bg-video-med.mp4" type="video/mp4">
-          Your browser does not support the video tag.
-      </video>
-
-      <!-- <img id="hero-img" src="/assets/img/hero/hero.jpg" /> -->
-      <div id="hero-overlay"></div>
-      <div class="container">
-          <div class="row justify-content-start">
-              <div class="col-12 col-md-12 col-lg-10">
-                  <div class="hero-content">
-                      <h1>Building innovative technology for K-12 classrooms and <span class="text-nowrap">AI-powered</span> products</h1>
-                      <p class="hero-tagline">We build custom software for education, and AI features and AI-native workflows for teams that want both speed and control.</p>
-                      <div class="hero-buttons">
-                          <a href="#case-studies" class="btn btn-primary">See our work</a>
-                          <a href="#ai-highlight" class="btn btn-primary">AI development</a>
-                      </div>
-                  </div>
-              </div>
-          </div>
+  <section class="hero">
+    <div class="wrap">
+      <h1 class="hero__title">Building innovative technology for <span class="nowrap">K-12</span> classrooms and <span class="nowrap">AI-powered</span> products</h1>
+      <div class="hero__sub">
+        <p class="lead hero__tagline">We build custom software for education, and AI features and AI-native workflows for teams that want both speed and control.</p>
+        <div class="hero__actions">
+          <a href="#case-studies" class="btn">See our work</a>
+          <a href="#ai-highlight" class="btn btn--outline">AI development</a>
+        </div>
       </div>
-  </div>
-
-  <div id="case-studies" class="project-highlight home-section d-flex flex-column">
-      <div class="container">
-          <div class="row justify-content-start">
-              <div class="col-12">
-                  <h2 class="section-title">Case studies</h2>
-                  <h3>Advancing education through innovative solutions</h3>
-              </div>
-              <div class="col-12 col-lg-9 pb-4">
-                  <p class="mb-4">Explore our portfolio of transformative projects, where our expertise in strategy, design, and technology comes together to enhance learning environments and drive educational success.</p>
-              </div>
-          </div>
+    </div>
+    <div class="wrap">
+      <div class="hero__media">
+        <video src="/assets/video/bg-video-med.mp4" muted loop autoplay playsinline aria-hidden="true"></video>
       </div>
+    </div>
+  </section>
+
+  <section id="case-studies" class="section" aria-labelledby="case-studies-title">
+    <div class="wrap">
+      <SectionHead eyebrow="Case studies" title="Advancing education through innovative solutions" id="case-studies-title">
+        <p class="lead">Explore our portfolio of transformative projects, where our expertise in strategy, design, and technology comes together to enhance learning environments and drive educational success.</p>
+      </SectionHead>
       <CaseStudies />
-  </div>
+    </div>
+  </section>
 
   <Testimonial index={6} />
 
   <AiHighlight />
 
-  <div id="about-section" class="home-section">
-      <div class="container">
-          <div class="row justify-content-start">
-              <div class="col-12 col-md-8 col-lg-6">
-                  <h2 class="section-title">What we do</h2>
-                  <h3>We are your design and technology partner</h3>
-                  <p>We craft comprehensive, innovative software for the education sector, and we build AI features and AI-native workflows for products in any field. Through our collaborative approach, we help organizations move into the digital future with impactful, advanced technology.</p>
-                  <a href="/services" class="btn btn-primary">Our services</a>
-              </div>
-          </div>
+  <section id="about-section" class="section" aria-labelledby="about-title">
+    <div class="wrap about">
+      <div class="about__text">
+        <SectionHead eyebrow="What we do" title="We are your design and technology partner" id="about-title">
+          <p class="lead">We craft comprehensive, innovative software for the education sector, and we build AI features and AI-native workflows for products in any field. Through our collaborative approach, we help organizations move into the digital future with impactful, advanced technology.</p>
+          <a href="/services" class="btn">Our services</a>
+        </SectionHead>
       </div>
-      <div class="section-image">
-          <img src="/assets/img/shape-stack-3.png">
+      <div class="about__art" aria-hidden="true">
+        <img src="/assets/img/shape-stack-3.png" alt="" loading="lazy">
       </div>
-  </div>
+    </div>
+  </section>
 
   <ServicesList />
 
   <Faq />
 </Layout>
+
+<script>
+  // Respect reduced-motion preferences for the hero video.
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.querySelectorAll<HTMLVideoElement>('.hero__media video').forEach((v) => {
+      v.removeAttribute('autoplay');
+      v.pause();
+    });
+  }
+</script>
