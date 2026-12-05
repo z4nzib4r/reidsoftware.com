@@ -1,0 +1,47 @@
+---
+import Layout from '../layouts/LayoutV2.astro';
+import PageHero from '../components/v2/PageHero.astro';
+
+// Experiments that live on the site as static pages under public/labs/.
+const experiments = [
+  {
+    href: '/labs/tiny-orbits/',
+    image: '/assets/img/labs/tiny-orbits.jpg',
+    name: 'Tiny Orbits',
+    kind: 'Browser game · three.js',
+    text: 'Fly a pocket solar system with real orbital physics. Hunt fifteen starlight shards, or race the Slingshot Cup against a rival ghost.',
+    cta: 'Play in your browser',
+  },
+];
+---
+
+<Layout
+  title="Labs | Experiments & Side Projects | Reid Software"
+  description="Reid Software Labs: games, toys and experiments we build to try out new ideas, tools and AI-native workflows."
+>
+  <PageHero crumbs={[{ label: 'labs' }]} title="Labs">
+    <p>Games, toys and experiments we build to try out new ideas, tools and AI-native workflows. Some are polished, some are rough, all of them are meant to be played with.</p>
+  </PageHero>
+
+  <section id="experiments" class="section" aria-label="Experiments">
+    <div class="wrap">
+      <ul class="case-tiles" role="list">
+        {experiments.map((lab) => (
+          <li class="case-tile">
+            <a href={lab.href} class="case-tile__link">
+              <div class="case-tile__media lab-tile__media">
+                <img src={lab.image} alt={`Screenshot of ${lab.name}`} loading="lazy">
+              </div>
+              <div class="case-tile__body">
+                <p class="eyebrow lab-tile__kind">{lab.kind}</p>
+                <h2 class="case-tile__title lab-tile__name">{lab.name}</h2>
+                <p class="lab-tile__text">{lab.text}</p>
+                <span class="link-arrow" aria-hidden="true">{lab.cta}</span>
+              </div>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+</Layout>
